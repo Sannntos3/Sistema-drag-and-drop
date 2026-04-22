@@ -12,10 +12,15 @@ body {
 }
 
 h2 {
-    margin: 20px;
+    margin: 10px 15px;
+    padding: 10px;
+    color: #fff;
+    background: #2c2b2b;
+    border: 1px solid #fff;
+
 }
 
-button {
+button{
     padding: 10px 15px;
     margin: 10px;
     cursor: pointer;
@@ -34,7 +39,7 @@ button {
     flex-wrap: wrap;
 }
 
-/* LISTA */
+/* Lista */
 .lista {
     width: 250px;
     background: #2c2b2b;
@@ -43,13 +48,13 @@ button {
     padding: 10px;
 }
 
-/* AREA DOS ITENS */
+/* Área de Itens */
 .area-itens {
     min-height: 200px;
     padding: 10px;
 }
 
-/* ITEM */
+/* Item */
 .item {
     background: #4494bf;
     padding: 10px;
@@ -58,12 +63,12 @@ button {
     cursor: grab;
 }
 
-/* ITEM SENDO ARRASTADO */
+/* Item sendo arrastado */
 .dragging {
     opacity: 0.5;
 }
 
-/* PLACEHOLDER */
+/* Placeholder */
 .placeholder {
     height: 40px;
     margin: 10px 0;
